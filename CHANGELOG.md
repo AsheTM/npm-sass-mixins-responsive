@@ -1,3 +1,8 @@
+# Unreleased
+
+- [x] Concrete npm description listing the mixins
+- [x] License changed from ISC to MIT
+
 
 # 2.0.0
 
