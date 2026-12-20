@@ -177,4 +177,4 @@ Range syntax needs Chrome 104+, Firefox 63+ and Safari 16.4+, so it is off by de
 
 ## License
 
-[ISC](LICENSE)
+[MIT](LICENSE)

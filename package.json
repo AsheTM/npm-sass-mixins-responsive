@@ -1,7 +1,7 @@
 {
   "name": "@ashetm/sass-mixins-responsive",
-  "version": "2.0.0",
-  "description": "Some responsive utilities Sass mixins for your needs",
+  "version": "2.0.1",
+  "description": "Sass mixins for responsive breakpoints and media queries: for-mobile, for-tablet, for-laptop, for-huge-screen, at-least, between, at-most.",
   "main": "index.scss",
   "sass": "index.scss",
   "style": "index.scss",
@@ -48,7 +48,7 @@
     "name": "Haitham DAWOUD",
     "url": "https://ashetm.com"
   },
-  "license": "ISC",
+  "license": "MIT",
   "bugs": {
     "url": "https://github.com/AsheTM/sass-mixins-responsive/issues"
   },
